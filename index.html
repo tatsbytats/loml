@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>💘 Memory Match</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>💖 Match the Hearts 💖</h1>
+    <p class="subtitle">Match all the cards to reveal a surprise</p>
+  </header>
+
+  <div class="game" id="game"></div>
+
+  <h2 id="message" class="message"></h2>
+
+  <div id="responseBox" class="response-box hidden">
+    <input 
+      type="text" 
+      id="answerInput" 
+      class="answer-input" 
+      placeholder="Type your answer..."
+      autocomplete="off"
+    />
+    <div id="responseMessage" class="response-message"></div>
+  </div>
+
+  <button id="resetBtn" class="reset-btn">Play Again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
